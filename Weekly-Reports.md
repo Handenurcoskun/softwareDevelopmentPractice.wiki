@@ -11,3 +11,6 @@ October 4 - 11th
 Task | Type of work | Duration(hr)
 -- | -- | --
 Create project repository | Github | 1
+Create Home and Weekly Reports wiki pages | Documentation | 2
+Search about GitHub wiki page usage | Research | 2
+Make a research on Git and prepare documentation | Documentation | 5
