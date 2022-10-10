@@ -13,5 +13,5 @@ Task | Type of work | Duration(hr)
 Create project repository | Github | 1
 Create Home and Weekly Reports wiki pages | Documentation | 2
 Search about GitHub wiki page usage | Research | 2
-Make a research on Git and prepare documentation | Documentation | 5
-Make a research on Wikidata and prepare documentation | Documentation | 3
+Make a research on Git and prepare documentation | Documentation | 4
+Make a research on Wikidata and prepare documentation | Documentation | 2
