@@ -8,7 +8,7 @@ Common Git Commands##
 
 * ## git init
 
-This command turns a directory into an empty Git repository. This is the first step in creating a repository. After running git init, adding and committing files/directories is possible.
+This command turns a directory into an empty Git repository. This is the first step in creating a repository. After running git init, adding and committing is possible.
 
 `$ cd /Users/computer-name/Documents/website`
 
@@ -21,7 +21,7 @@ Adds files in the to the staging area for Git. Before a file is available to com
 
 * ## git commit
 
-Record the changes made to the files to a local repository. For easy reference, each commit has a unique ID.
+Record the changes made to the files to a local repository. For easy reference, each commit has a **unique ID**.
 
 It’s best practice to include a message with each commit explaining the changes made in a commit. Adding a commit message helps to find a particular change or understanding the changes.
 
