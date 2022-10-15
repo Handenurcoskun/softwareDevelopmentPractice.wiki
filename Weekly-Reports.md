@@ -1,6 +1,16 @@
 ### Weekly Reports
 
 ***
+## Week 2
+
+October 11 - 18th
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+[Create Scenarios and Document them](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/20) | Planning | 2
+[Create Elicitation Questions and Document them](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/19) | Planning | 2
+[Create User Stories and Document them](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/18) | Planning | 2
+
 
 ## Week 1
 
@@ -10,8 +20,8 @@ October 4 - 11th
 
 Task | Type of work | Duration(hr)
 -- | -- | --
-Create project repository | Github | 1
-Create Home and Weekly Reports wiki pages | Documentation | 2
-Search about GitHub wiki page usage | Research | 2
-Make a research on Git and prepare documentation | Documentation | 4
-Make a research on Wikidata and prepare documentation | Documentation | 2
+[Create project repository](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/18) | Github | 1
+[Create Home and Weekly Reports wiki pages](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/2) | Documentation | 2
+[Search about GitHub wiki page usage](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/3) | Research | 2
+[Make a research on Git and prepare documentation](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/1) | Documentation | 4
+[Make a research on Wikidata and prepare documentation](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/9) | Documentation | 2
