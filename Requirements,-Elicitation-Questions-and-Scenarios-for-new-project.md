@@ -45,6 +45,19 @@ This page is created to document User Stories, Elicitation Questions and Scenari
 * Does this project meet the needs and solve the problem we’re trying to solve?
 * How might we think about this project a bit differently?
 
+## Persona 1:
+
+Furkan is a software developer. Furkan is also very interested in music. He enjoys recording what he discovers, especially software and music, while surfing his social media accounts. However, he has difficulty in finding the relevant content, as he sometimes takes screenshots of what he has recorded, and sometimes adds it to the important ones in the relevant social media account.
+
+
+## Persona 2:
+
+Figen is a housewife and has two children. He likes to browse social media, find recipes, keep them and try them whenever he can. The speeches spoken by their children in meetings with the parents of their classmates on zoom or meet need to take notes. Sometimes it gets lost between the notes. He thinks he needs a tool in this regard.
+
+## Persona 3:
+
+Tuğçe is a doctor and acts in theater. He participates in plenty of online events in these two areas. He takes lots of notes at conferences and writes down the speakers and what he has learned. He doesn't like having to carry papers with him. They like to share the notes they took with their friends among themselves. However, since this is in the form of sharing photos of notes on paper, it can be difficult to find content that was shared a month or a year ago.
+
 ## Scenarios
 
 Scenario 1
