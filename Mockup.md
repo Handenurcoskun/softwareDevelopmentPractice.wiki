@@ -13,6 +13,12 @@
 
 <img width="1275" alt="home" src="https://user-images.githubusercontent.com/75884176/197771219-793ffdab-27ef-4c35-baa6-c5ffdcb65981.png">
 
+All posts has comment section
+
+<img width="1273" alt="Screen Shot 2022-10-25 at 17 04 16" src="https://user-images.githubusercontent.com/75884176/197797316-d16bb509-a250-44bf-83b8-b3f4774d7e78.png">
+
+
+
 ## Profile Page
 
 
