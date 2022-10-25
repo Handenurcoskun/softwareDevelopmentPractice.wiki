@@ -1,6 +1,17 @@
 ### Weekly Reports
 
 ***
+
+## Week 3
+
+October 18 - 25th
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+[Write a wiki page for Notebook+ mockup](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/22) | UX Design | 1
+[Create mockup site with Justinmind app](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/21) | Document | 3
+
+
 ## Week 2
 
 October 11 - 18th
