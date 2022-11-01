@@ -2,7 +2,7 @@
 
 ***
 
-## Week 3
+## Week 4
 
 October 25 - November 1st
 
