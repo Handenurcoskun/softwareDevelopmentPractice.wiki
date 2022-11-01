@@ -4,6 +4,14 @@
 
 ## Week 3
 
+October 25 - November 1st
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+[Write a wiki page for Notebook+ mockup](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/23) | Research | 4
+
+## Week 3
+
 October 18 - 25th
 
 Task | Type of work | Duration(hr)
