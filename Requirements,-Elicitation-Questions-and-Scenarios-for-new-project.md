@@ -1,5 +1,10 @@
 This page is created to document User Stories, Elicitation Questions and Scenarios for the term project.
 
+Terminologies of Notebook+ Application:
+* Memory: user can copy a link from Instagram, Facebook, Linkedin, Twitter, Pinterest and share link with users own comment.
+User and users friends can comment under the memory.
+
+
 ## User Stories
 
 * As a user, I want to share a linkedin post on my profile so that  I can store it as post in my profile
