@@ -7,38 +7,37 @@ The act of writing a memory is called memorizing.
 Memories can be up to 200 characters long of comment, including spaces, and can include URLs from other applications.
 
 
+* The system shall allow users to register with their username and password and obtain a unique user ID.
+* The system shall allow users to log in with their username and password.
+* The system shall let the user create a memory that has a title, contents, and link from another application.
+* The system shall let the user edit a memory that has a title, contents, and link from another application.
+* The system shall let the user delete a memory that has a title, contents, and link from another application.
+* The system should have an advanced search function that can search for specific string values, and sort them alphabetically.
+* The system shall allow users to add friends.
+* The system shall allow users to see friendship requests.
+* The system shall allow users to accept or decline friendship requests.
+* The system shall allow users to see friends' memories on the home page.
 
-*The system shall allow users to register with their username and password and obtain a unique user ID.
-*The system shall allow users to log in with their username and password.
-*The system shall let the user create a memory that has a title, contents, and link from another application.
-*The system shall let the user edit a memory that has a title, contents, and link from another application.
-*The system shall let the user delete a memory that has a title, contents, and link from another application.
-*The system should have an advanced search function that can search for specific string values, and sort them alphabetically.
-*The system shall allow users to add friends.
-*The system shall allow users to see friendship requests.
-*The system shall allow users to accept or decline friendship requests.
-*The system shall allow users to see friends' memories on the home page.
 
-
-*The system shall allow users to share a LinkedIn post link on their profile with their own comments as a memory.
-*The system shall allow users to share an Instagram post link on their profile with their own comments as a memory.
-*The system shall allow users to share a Facebook post link on their profile with their own comments as a memory.
-*The system shall allow users to share a zoom chat message on their profile with their own comment as a memory.
-*The system shall allow users to share a google meet chat message on their profile with their own comment as a memory.
-*The system shall allow users to share a Microsoft teams chat message on their profile with their own comment as a memory.
-*The system shall allow users to share an Instagram story link on their profile with their own comments as a memory.
-*The system shall allow users to share a Twitter tweets link on their profile with their own comment as a memory.
-*The system shall allow users to share a Facebook page link on their profile with their own comments as a memory.
-*The system shall allow users to share a youtube video link on their profile with their own comments as a memory.
-*The system shall allow users to share a Twitter user profile link on their profile with their own comments as a memory.
-*The system shall allow users to share a Trendyol product link on their profile with their own comments as a memory.
-*The system shall allow users to share a Sahibinden page link on their profile with their own comments as a memory.
-*The system shall allow users to share a Trendyol collection link on their profile with their own comments as a memory.
-*The system shall allow users to share an N11 product link on their profile with their own comments as a memory.
-*The system shall allow users to share a Hepsiburada product link on their profile with their own comments as a memory.
-*The system shall allow users to share a Ciceksepeti product link on their profile with their own comments as a memory.
-*The system shall allow users to share a Letgo product link on their profile with their own comments as a memory.
-*The system shall allow users to see all the memories users shared on their profile pages sorted based on time.
+* The system shall allow users to share a LinkedIn post link on their profile with their own comments as a memory.
+* The system shall allow users to share an Instagram post link on their profile with their own comments as a memory.
+* The system shall allow users to share a Facebook post link on their profile with their own comments as a memory.
+* The system shall allow users to share a zoom chat message on their profile with their own comment as a memory.
+* The system shall allow users to share a google meet chat message on their profile with their own comment as a memory.
+* The system shall allow users to share a Microsoft teams chat message on their profile with their own comment as a memory.
+* The system shall allow users to share an Instagram story link on their profile with their own comments as a memory.
+* The system shall allow users to share a Twitter tweets link on their profile with their own comment as a memory.
+* The system shall allow users to share a Facebook page link on their profile with their own comments as a memory.
+* The system shall allow users to share a youtube video link on their profile with their own comments as a memory.
+* The system shall allow users to share a Twitter user profile link on their profile with their own comments as a memory.
+* The system shall allow users to share a Trendyol product link on their profile with their own comments as a memory.
+* The system shall allow users to share a Sahibinden page link on their profile with their own comments as a memory.
+* The system shall allow users to share a Trendyol collection link on their profile with their own comments as a memory.
+* The system shall allow users to share an N11 product link on their profile with their own comments as a memory.
+* The system shall allow users to share a Hepsiburada product link on their profile with their own comments as a memory.
+* The system shall allow users to share a Ciceksepeti product link on their profile with their own comments as a memory.
+* The system shall allow users to share a Letgo product link on their profile with their own comments as a memory.
+* The system shall allow users to see all the memories users shared on their profile pages sorted based on time.
 
 
 ## Elicitation Questions
