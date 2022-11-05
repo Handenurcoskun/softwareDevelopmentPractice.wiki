@@ -1,6 +1,13 @@
 ### Weekly Reports
 
 ***
+## Week 5
+
+November 1 - 8th
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+[Go over the requirements and make corrections](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/25) | Documentation | 1
 
 ## Week 4
 
