@@ -1,36 +1,45 @@
 This page is created to document User Stories, Elicitation Questions and Scenarios for the term project.
 
 Terminologies of Notebook+ Application:
-* Memory: user can copy a link from Instagram, Facebook, Linkedin, Twitter, Pinterest and share link with users own comment.
-User and users friends can comment under the memory.
+* Memory: The user can copy a link from Instagram, Facebook, Linkedin, Twitter, and Pinterest and share the link with the user's own comments.
+Users and users' friends can comment under the memory.
+The act of writing a memory is called memorizing.
+Memories can be up to 200 characters long of comment, including spaces, and can include URLs from other applications.
 
 
-## User Stories
 
-* As a user, I want to share a linkedin post on my profile so that  I can store it as post in my profile
-* As a user, I want to share a instagram post on my profile so that  I can store it as post in my profile
-* As a user, I want to share a facebook post on my profile so that I can store it as post in my profile
-* As a user, I want to share a zoom chat message on my profile so that I can store it as post in my profile
-* As a user, I want to share a google meet chat message on my profile so that I can store it as post in my profile
-* As a user, I want to share a microsoft teams chat message on my profile so that I can store it as post in my profile
-* As a user, I want to share a microsoft teams chat message on my profile so that I can store it as post in my profile
-* As a user, I want to share a instagram story on my profile so that  I can store it as post in my profile
-* As a user, I want to share a twitter tweet on my profile so that  I can store it as post in my profile
-* As a user, I want to share a facebook page on my profile so that I can store it as post in my profile
-* As a user, I want to share a instagram user on my profile so that  I can store it as post in my profile
-* As a user, I want to share a youtube video on my profile so that  I can store it as post in my profile
-* As a user, I want to share a twitter user on my profile so that  I can store it as post in my profile
-* As a user, I want to share a trendyol product on my profile so that  I can store it as post in my profile
-* As a user, I want to share a sahibinden page on my profile so that  I can store it as post in my profile
-* As a user, I want to share a trendyol collection on my profile so that  I can store it as post in my profile
-* As a user, I want to share a n11 product on my profile so that  I can store it as post in my profile
-* As a user, I want to share a hepsiburada product on my profile so that  I can store it as post in my profile
-* As a user, I want to share a ciceksepeti product on my profile so that  I can store it as post in my profile
-* As a user, I want to share a letgo product on my profile so that  I can store it as post in my profile
-* As a user, I want to list all post i shared in my profile page on my profile so that  I can see products sorted on your page based on time 
-* As a user, I want to add friends so that i can connect with them
-* As a user, I want to see my friends post on my home page so that i can see their interests
-* As a user, I want to be able to edit my posts
+*The system shall allow users to register with their username and password and obtain a unique user ID.
+*The system shall allow users to log in with their username and password.
+*The system shall let the user create a memory that has a title, contents, and link from another application.
+*The system shall let the user edit a memory that has a title, contents, and link from another application.
+*The system shall let the user delete a memory that has a title, contents, and link from another application.
+*The system should have an advanced search function that can search for specific string values, and sort them alphabetically.
+*The system shall allow users to add friends.
+*The system shall allow users to see friendship requests.
+*The system shall allow users to accept or decline friendship requests.
+*The system shall allow users to see friends' memories on the home page.
+
+
+*The system shall allow users to share a LinkedIn post link on their profile with their own comments as a memory.
+*The system shall allow users to share an Instagram post link on their profile with their own comments as a memory.
+*The system shall allow users to share a Facebook post link on their profile with their own comments as a memory.
+*The system shall allow users to share a zoom chat message on their profile with their own comment as a memory.
+*The system shall allow users to share a google meet chat message on their profile with their own comment as a memory.
+*The system shall allow users to share a Microsoft teams chat message on their profile with their own comment as a memory.
+*The system shall allow users to share an Instagram story link on their profile with their own comments as a memory.
+*The system shall allow users to share a Twitter tweets link on their profile with their own comment as a memory.
+*The system shall allow users to share a Facebook page link on their profile with their own comments as a memory.
+*The system shall allow users to share a youtube video link on their profile with their own comments as a memory.
+*The system shall allow users to share a Twitter user profile link on their profile with their own comments as a memory.
+*The system shall allow users to share a Trendyol product link on their profile with their own comments as a memory.
+*The system shall allow users to share a Sahibinden page link on their profile with their own comments as a memory.
+*The system shall allow users to share a Trendyol collection link on their profile with their own comments as a memory.
+*The system shall allow users to share an N11 product link on their profile with their own comments as a memory.
+*The system shall allow users to share a Hepsiburada product link on their profile with their own comments as a memory.
+*The system shall allow users to share a Ciceksepeti product link on their profile with their own comments as a memory.
+*The system shall allow users to share a Letgo product link on their profile with their own comments as a memory.
+*The system shall allow users to see all the memories users shared on their profile pages sorted based on time.
+
 
 ## Elicitation Questions
 
