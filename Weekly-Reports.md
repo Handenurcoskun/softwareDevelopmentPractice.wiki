@@ -11,6 +11,9 @@ Task | Type of work | Duration(hr)
 [Researching the technologies that can be used in the backend and deciding on the language to be used](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/5) | Development | 4
 [Researching the technologies that can be used in the frontend and deciding on the language to be used](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/6) | Development | 4
 [Research and decide on the most suitable database for the project ](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/7) | Development | 1
+[UX design of the home page](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/10) | Design | 1
+[UX design of the profile page](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/11) | Design | 1
+
 
 
 ## Week 4
