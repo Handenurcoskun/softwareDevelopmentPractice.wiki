@@ -13,6 +13,7 @@ Task | Type of work | Duration(hr)
 [Research and decide on the most suitable database for the project ](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/7) | Development | 1
 [UX design of the home page](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/10) | Design | 1
 [UX design of the profile page](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/11) | Design | 1
+[Work on basic web application infrastructure with login and run it ](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/25) | Design | 6
 
 
 
