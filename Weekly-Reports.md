@@ -8,6 +8,10 @@ November 1 - 8th
 Task | Type of work | Duration(hr)
 -- | -- | --
 [Go over the requirements and make corrections](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/25) | Documentation | 1
+[Researching the technologies that can be used in the backend and deciding on the language to be used](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/5) | Development | 4
+[Researching the technologies that can be used in the frontend and deciding on the language to be used](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/6) | Development | 4
+[Research and decide on the most suitable database for the project ](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/7) | Development | 1
+
 
 ## Week 4
 
