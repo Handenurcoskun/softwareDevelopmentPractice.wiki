@@ -1,6 +1,15 @@
 ### Weekly Reports
 
 ***
+## Week 6
+
+November 8 -15th
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+[Search dockerizing project and write docker file](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/26) | Docker | 4
+
+
 ## Week 5
 
 November 1 - 8th
