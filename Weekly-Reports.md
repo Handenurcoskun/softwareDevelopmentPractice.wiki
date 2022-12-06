@@ -1,6 +1,15 @@
 ### Weekly Reports
 
 ***
+## Week 9
+
+November 29 -December 6th
+
+Task | Type of work | Duration(hr)
+-- | -- | --
+[Deploy project to AWS](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/27) | Docker | 6
+
+
 ## Week 6
 
 November 8 -15th
