@@ -8,6 +8,7 @@ November 29 -December 6th
 Task | Type of work | Duration(hr)
 -- | -- | --
 [Deploy project to AWS](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/27) | Docker | 6
+[Work on db structure and document it](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/17) | Database | 3
 
 
 ## Week 6
