@@ -9,6 +9,7 @@ Task | Type of work | Duration(hr)
 -- | -- | --
 [Deploy project to AWS](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/27) | Database | 6
 [Work on db structure and document it](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/17) | Database | 3
+[Research cloud computing services and pick one](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/16) | Cloud | 3
 
 
 ## Week 6
