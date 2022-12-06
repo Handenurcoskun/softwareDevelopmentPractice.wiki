@@ -16,7 +16,7 @@ November 8 -15th
 
 Task | Type of work | Duration(hr)
 -- | -- | --
-[Search dockerizing project and write docker file](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/26) | Docker | 4
+[Search dockerizing project and write docker file](https://github.com/Handenurcoskun/softwareDevelopmentPractice/issues/26) | Cloud | 4
 
 
 ## Week 5
