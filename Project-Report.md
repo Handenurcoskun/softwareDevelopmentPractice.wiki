@@ -1,4 +1,7 @@
-[Project Report word version](https://docs.google.com/document/d/1wImi-DlLGgcIOFTUjHdL6vPxYa-DUxnox0F0Y9OlAwY/edit?usp=sharing)# Honor Code
+[Project Report word version](https://docs.google.com/document/d/1wImi-DlLGgcIOFTUjHdL6vPxYa-DUxnox0F0Y9OlAwY/edit?usp=sharing)
+
+
+# Honor Code
 
 Related to the submission of all the project deliverables for the Swe573 2022 Fall semester project reported in this report, I, Handenur Coşkun, declare that:
 
