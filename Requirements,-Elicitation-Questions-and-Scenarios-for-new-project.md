@@ -29,6 +29,7 @@ Memories can be up to 200 characters long of comment, including spaces, and can 
 * The system should be written with Java and Spring Framework.
 * The system should use PostgreSQL.
 * The system should be dockerize.
+* The user should be able to change the application language.
 
 
 ## Elicitation Questions
