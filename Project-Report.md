@@ -1,45 +1,30 @@
-SWE 573 Report
-
-[**Honor Code](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.5ke8q4posfwo)	[1**](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.5ke8q4posfwo)**
-
-[**Test User](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.rb7125r1kvhi)	[2**](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.rb7125r1kvhi)**
-
-[**3rd Party Softwares](#_8zzqd7dwghm9)	**2****
-
-[**Project details](#_luumh4r5dx20)	**3****
-
-[Overview](#_hgtsgp6tqxjv)	3
-
-[Software Requirements Specification](#_fhcupu8994yt)	3
-
-[Elicitation Questions](#_fgbtmiyedw51)	3
-
-[The User Stories](#_30zdt4jw144z)	4
-
-[Scenarios](#_z7dqjif8e9yt)	4
-
-[Scenario 1](#_5phdmlh8lvqq)	4
-
-[Scenario 2](#_rclkrbyo8v9k)	4
-
-[Scenario 3](#_rjmud9sakc1q)	5
-
-[Requirements](#_mf7sua1t7uoq)	5
-
-[Design (Software & Mockups)](#_uavxvsfz239c)	6
-
-[UML diagrams and images](#_57a05sa4t96f)	9
-
-[Status of your project](#_z7dh0e23yc5x)	9
-
-[Status of Deployment](#_8zk9fdfq1wxv)	10
-
-[System manual](#_jb2a4x4vk9as)	10
-
-[User manual](#_2iyhxp5m5ljb)	11
-
-[Authentication](#_xlvwphi0azm1)	11
-
+Honor Code	
+Project Repository	
+Test User	
+3rd Party Softwares	
+Languages	
+Project details	
+Overview	
+Software Requirements Specification	
+Scenarios	
+Scenario 1	
+Scenario 2	
+Scenario 3	
+Design (Software & Mockups)	
+Sign In Page
+Sign Up Page	
+Home Page	
+Profile Page	
+Friends Page	
+Friend Requests Page	
+UML Diagram	
+Status of your project
+Status of Deployment
+System manual
+User manual
+Authentication
+Demo	
+References
 [6. Reset password (http://18.184.51.118/account/reset-password)](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.st1nlnv2bkvw)	[15](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.st1nlnv2bkvw)
 
 [7. Search Bar](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.ad0tkd7g0i9j)	[15](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.ad0tkd7g0i9j)
