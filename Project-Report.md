@@ -266,7 +266,7 @@ If you want to log out, you may use the “Sign out” button inside the Account
 
 ## Demo
 
-- Demo link of the project: <https://drive.google.com/drive/folders/1DM9HUX2TA3icUanl6TI1ZsE3-Pd1wqVF?usp=sharing>
+- Demo link of the project: <https://youtu.be/pLodrXH2Was>
 # References
 - Stackoverflow:
   - There are probably hundreds of pages from here.
