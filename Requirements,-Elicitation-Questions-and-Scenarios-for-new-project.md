@@ -7,8 +7,13 @@ The act of writing a memory is called memorizing.
 Memories can be up to 200 characters long of comment, including spaces, and can include URLs from other applications.
 
 
-* The system shall allow users to register with their username and password and obtain a unique user ID.
-* The system shall allow users to log in with their username and password.
+* The user should be able login with its username or email and password. 
+* The user should be able to register to the system with its name, surname, The username and password. 
+* The user should be able to reset its password.
+* The user should be able to change its user information.
+* The user should be able to change its profile picture.
+* The user should be able to add a profile picture.
+* The user should be able to change its registered mail address.
 * The system shall let the user create a memory containing a title, contents, and link from another application.
 * The system shall let the user edit a memory containing a title, contents, and link from another application.
 * The system shall let the user delete a memory containing a title, contents, and link from another application.
