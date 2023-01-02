@@ -19,6 +19,11 @@ Memories can be up to 200 characters long of comment, including spaces, and can 
 * The system shall allow users to see friends' memories on the home page.
 * The system shall allow users to share a LinkedIn post link, an Instagram post link, a Facebook post link, a zoom chat message, a google meet chat message, Microsoft teams chat message, an Instagram story link, a Twitter tweets link, a Facebook page link, a youtube video link, a Twitter user profile link, a Trendyol product link, Sahibinden page link, a Trendyol collection link, N11 product link, a Hepsiburada product link, a Ciceksepeti product link, a Letgo product link,  on their profile with their own comments as a memory.
 * The system shall allow users to see all the memories users shared on their profile pages sorted based on time.
+* The system should have a web application.
+* The system should keep passwords encrypted in the database.
+* The system should be written with Java and Spring Framework.
+* The system should use PostgreSQL.
+* The system should be dockerize.
 
 
 ## Elicitation Questions
