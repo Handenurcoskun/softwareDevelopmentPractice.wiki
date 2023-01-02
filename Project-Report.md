@@ -1,48 +1,3 @@
-Honor Code	
-Project Repository	
-Test User	
-3rd Party Softwares	
-Languages	
-Project details	
-Overview	
-Software Requirements Specification	
-Scenarios	
-Scenario 1	
-Scenario 2	
-Scenario 3	
-Design (Software & Mockups)	
-Sign In Page
-Sign Up Page	
-Home Page	
-Profile Page	
-Friends Page	
-Friend Requests Page	
-UML Diagram	
-Status of your project
-Status of Deployment
-System manual
-User manual
-Authentication
-Demo	
-References
-[6. Reset password (http://18.184.51.118/account/reset-password)](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.st1nlnv2bkvw)	[15](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.st1nlnv2bkvw)
-
-[7. Search Bar](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.ad0tkd7g0i9j)	[15](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.ad0tkd7g0i9j)
-
-[8. Comment](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.e18e6ea033ny)	[15](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.e18e6ea033ny)
-
-[9. Update Profile (http://18.184.51.118/account/profile-update)](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.ekwmmwwt7tzv)	[16](https://docs.google.com/document/d/1OXTvuHS1ajRVNcxNshAFzSmaqIHFRJclhYTuq1956fM/edit#heading=h.ekwmmwwt7tzv)
-
-[Test results (unit & user)](#_fcgopkfg7ye)	17
-
-[Demo](#_qtksabdema63)	17
-
-[**References](#_gy2d6mz6amae)	**17****
-
-#
-
-
-#
 
 # Honor Code
 
@@ -56,30 +11,6 @@ Related to the submission of all the project deliverables for the Swe573 2022 Fa
 Handenur COŞKUN
 
 #
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 # Project Repository
